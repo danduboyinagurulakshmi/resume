@@ -1,0 +1,26 @@
+*{
+    font-family:'Arial';
+}
+h1{
+    color:green;
+    text-align:center;
+    font-weight: bolder;
+    display: inline;
+}
+h2{
+    color:green;
+    text-align:center;
+    text-decoration: solid underline;
+}
+div{
+    border:2px solid black;
+    padding:10px;
+    margin:10px;
+    background-color:lightgrey;
+    
+    text-align:center;
+}
+body{
+    background-color:lightblue;
+
+}
